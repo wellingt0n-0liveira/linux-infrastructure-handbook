@@ -1,0 +1,42 @@
+{
+  "schema": "lih-derived-evidence-v1",
+  "experiment": "TI-001",
+  "date_utc": "2026-12-11",
+  "original_files_verified_by_author": 31,
+  "selected_source_sha256": {
+    "exp01-build.log": "97b608a9634035925d22c5eb9084edae4b19d92b3bb325efdf137f6dd749a849",
+    "exp02-build.log": "d0c8e53f3d2a62f9e41d20bbb54a58eb1bf4d9b40205c3676781610c490ac9d8",
+    "exp03-build.log": "2ca25a3a58a9861af71ec072958476fc17e0dce2a68c558bd38b8b5c589acadc",
+    "exp04-build.log": "e6d4851150f5c66dd9830b19f552f91c7fb16540520547717d564c682ea7aaba",
+    "summary.txt": "12b94aa572332eb31ed42a4c696f4dc2d5300eeb4e07ae2a3f38734cecbba43a",
+    "cache-indicators.txt": "c8d37190826131c0106dcdf8fc24b08f71b6a7a12c4ff1ac4530846534be1db5",
+    "comparison.txt": "14478452a6f6c7070b8fb2aa5438364d46d1c1b33d44d696917122916e9aa866",
+    "package-comparison.txt": "b08fa86f2ca9a6ef07592fa345e50c0ef72403da2b167d660beb29518751ff99",
+    "exp01-packages.txt": "6f85b19e99c701f25c5683277750542f1a865220a7d83938339f0af59c438ac1",
+    "exp02-packages.txt": "6f85b19e99c701f25c5683277750542f1a865220a7d83938339f0af59c438ac1",
+    "exp03-packages.txt": "6f85b19e99c701f25c5683277750542f1a865220a7d83938339f0af59c438ac1",
+    "exp04-packages.txt": "6f85b19e99c701f25c5683277750542f1a865220a7d83938339f0af59c438ac1"
+  },
+  "independent_verification": false,
+  "raw_evidence_publication_authorized": false,
+  "publication_authorized": true,
+  "derived_results_sha256": "1f998af9d064fd0d7eb37c3c217ceda1c902788094ba6f95091bb97e1ebe2d12",
+  "publication_approval": {
+    "authorized_by": "Wellington Oliveira",
+    "recorded_at_utc": "2026-12-11T01:46:28Z",
+    "human_review_confirmed": true,
+    "documented_limitations_acknowledged": true,
+    "ai_collaboration_acknowledged": true,
+    "assessment": "LIH-HTV-LITE-001",
+    "assessment_score": 89,
+    "minimum_score": 85,
+    "assessment_result": "approved",
+    "critical_security_criterion": "approved",
+    "raw_evidence_publication_authorized": false
+  },
+  "assessment_record": {
+    "path": "assessment/lih-htv-lite-001.md",
+    "sha256": "6d97e3ec5d3611310229fd8991d334ce05f66ed46cbd4eac0307286574fe00b1",
+    "independent_certification": false
+  }
+}
