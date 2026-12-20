@@ -51,30 +51,39 @@ The project covers the following technical areas:
 | Security | System hardening and infrastructure security |
 | CI/CD | Git and GitHub Actions |
 
-## Content Index
+## Table of Contents
 
-### Linux
+### DevOps & CI/CD
 
-#### Networking
+- [Beyond the Green Pipeline: When Passing Tests Is Not Enough](articles/devops/ci-cd/beyond-the-green-pipeline) — **Published**
 
-| Article | Status |
-| :--- | :--- |
-| Troubleshooting Linux Networking with iproute2 | In development |
+### Containers & Docker
+
+- [Build Cache Behavior and Invalidation in Docker BuildKit](technical-insights/docker/cache-invalidation) — **Published**
+
+### Linux & Networking
+
+- Linux Network Diagnostics with iproute2 — *In development*
 
 New content will be added as it is developed, reviewed, and validated.
 
 ## Repository Structure
 
-The repository is designed to grow incrementally through a modular structure.
+The project structure grows modularly as new studies and labs are validated:
 
 ```text
 linux-infrastructure-handbook/
 ├── README.md
 ├── README.en.md
+├── LICENSE
 ├── .gitignore
-└── articles/
-    └── linux/
-        └── networking/
+├── articles/
+│   └── devops/
+│       └── ci-cd/
+│           └── beyond-the-green-pipeline/
+└── technical-insights/
+    └── docker/
+        └── cache-invalidation/
 ```
 
 Labs, scripts, visual assets, and automation workflows will be introduced as the project evolves.
