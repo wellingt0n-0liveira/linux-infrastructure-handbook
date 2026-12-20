@@ -53,28 +53,37 @@ O projeto tem como escopo as seguintes áreas:
 
 ## Índice de conteúdo
 
-### Linux
+### DevOps & CI/CD
 
-#### Networking
+- [Além do pipeline verde: quando passar nos testes não é suficiente](articles/devops/ci-cd/beyond-the-green-pipeline) — **Publicado**
 
-| Artigo | Status |
-| :--- | :--- |
-| Diagnóstico de redes Linux com iproute2 | Em desenvolvimento |
+### Containers & Docker
+
+- [Comportamento do cache de build e invalidação no Docker BuildKit](technical-insights/docker/cache-invalidation) — **Publicado**
+
+### Linux & Networking
+
+- Diagnóstico de redes Linux com iproute2 — *Em desenvolvimento*
 
 Novos conteúdos serão adicionados conforme forem desenvolvidos, revisados e validados.
 
 ## Organização do repositório
 
-A estrutura do projeto foi planejada para crescer de forma modular.
+A estrutura do projeto cresce de forma modular conforme novos estudos e laboratórios são validados:
 
 ```text
 linux-infrastructure-handbook/
 ├── README.md
 ├── README.en.md
+├── LICENSE
 ├── .gitignore
-└── articles/
-    └── linux/
-        └── networking/
+├── articles/
+│   └── devops/
+│       └── ci-cd/
+│           └── beyond-the-green-pipeline/
+└── technical-insights/
+    └── docker/
+        └── cache-invalidation/
 ```
 
 Laboratórios, scripts, recursos visuais e workflows de automação serão incorporados conforme a evolução do projeto.
